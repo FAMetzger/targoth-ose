@@ -39,8 +39,9 @@ The realm borders the Wildlands and the people of Miteryn have  complicated rela
 
 [[Dutchy Merrik\|Dutchy Merrik]]– Predominantly human.
 	Main city – Marsakirk- port town
-	Border Stronghold of [[Targoth/Locations/Steen Player Knowledge\|Steen Player Knowledge]]
-	 
+	Steen - Border Stronghold of [[Targoth/Locations/Steen Player Knowledge\|Steen Player Knowledge]]
+	Gul- Walled Frontier Village 2 day SW of Steen [[Gul Player Knowledge\|Gul Player Knowledge]]
+	
 
 
 **Dutchy of Borak**- one of the few places in realm with equal parts dwarf, elf, human, halfling

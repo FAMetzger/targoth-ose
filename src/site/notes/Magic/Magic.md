@@ -109,5 +109,6 @@ Adding spells to spell book (from captured spell books/scrolls)
 # **Special Topics**
 
 [[Magic/Home Brew- Sleep\|Home Brew- Sleep]]
+[[Invisibility Modification\|Invisibility Modification]]
 [[Rituals\|Rituals]]
 

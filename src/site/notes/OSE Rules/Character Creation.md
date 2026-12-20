@@ -65,7 +65,7 @@ Choose a class. Multi-classing is allowed. See Multiclass pg 53 in [[OSE Rules/O
 	Acolyte [[Carcass Crawler/Carcass Crawler 1\|Carcass Crawler 1]]
 	Assassin [[OSE Rules/OSE Advanced Characters\|OSE Advanced Characters]]
 	Bard [[OSE Rules/OSE Advanced Characters\|OSE Advanced Characters]]
-	Barbarian [[OSE Rules/OSE Advanced Characters\|OSE Advanced Characters]]
+	Barbarian [[OSE Rules/OSE Advanced Characters\|OSE Advanced Characters]]  [[Barbarian Modifications\|Barbarian Modifications]]
 	Beastmaster[[Carcass Crawler/Carcass Crawler 3\|Carcass Crawler 3]]
 	Cleric [[OSE Rules/OSE Classic Characters\|OSE Classic Characters]]
 	Druid [[OSE Rules/OSE Advanced Characters\|OSE Advanced Characters]]
@@ -79,6 +79,13 @@ Choose a class. Multi-classing is allowed. See Multiclass pg 53 in [[OSE Rules/O
 	Paladin [[OSE Rules/OSE Advanced Characters\|OSE Advanced Characters]]
 	Ranger [[OSE Rules/OSE Advanced Characters\|OSE Advanced Characters]]
 	Thief [[OSE Rules/OSE Classic Characters\|OSE Classic Characters]]
+
+
+# Gestalt
+Level up at the highest Progression rate (e.g., Fighter/Wizard 1 will level to 2 at 2500)
+HP Roll die for each class, take average. 
+Arcane spells unable to be cast in heavy armor
+
 
 
 # Determine Languages 
